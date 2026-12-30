@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#283a6b"/><stop offset="1" stop-color="#0b0f1e"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe59a"/><stop offset="1" stop-color="#f59e1b"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <path fill="url(#gold)" d="M300 76a176 176 0 1 0 132 270A150 150 0 0 1 300 76z"/>
+  <g stroke="#fff" stroke-width="20" stroke-linecap="round" opacity=".85"><path d="M70 208h82M54 262h110M84 316h68"/></g>
+  <g fill="#10152a"><ellipse cx="258" cy="262" rx="48" ry="44"/><ellipse cx="326" cy="262" rx="34" ry="32"/></g>
+  <g stroke="#10152a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M246 232l-36-62-46 16M280 232l18-68 52-14M246 292l-36 62-46-16M280 292l18 68 52 14"/>
+  </g>
+  <g fill="#ff5a3c"><circle cx="342" cy="250" r="9"/><circle cx="342" cy="274" r="9"/></g>
+</svg>
