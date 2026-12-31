@@ -2,11 +2,11 @@
 /* Menus, hunter gallery, settings, credits, HUD and pop-up cards. */
 
 /* ================================================================
-   DEVELOPERS: paste each Facebook profile link between the quotes.
+   DEVELOPERS: names and Facebook profile links.
    ================================================================ */
 const DEVELOPERS = [
-  { name: "James Daudi", facebook: "https://www.facebook.com/nyasatech1" },
-  { name: "Philimon Isaac", facebook: "" } // <-- paste Philimon's link here
+  { name: "James Daudi", facebook: "https://www.facebook.com/share/1EAti6YsWp/" },
+  { name: "Philimon Isaac", facebook: "https://www.facebook.com/share/1VqsRQAY8Q/" }
 ];
 
 const ICONS = {
